@@ -9,3 +9,5 @@ The files contain a main class, a class that represents a single shopping item a
 ## Installation
 
 Download all of the files contained in the repository, then run the main 'Main.java' file to execute the programme.
+
+![Example image](example.png)
